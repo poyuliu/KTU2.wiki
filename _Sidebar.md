@@ -1,2 +1,3 @@
 ### [**KTU tutorial**](https://github.com/poyuliu/KTU/wiki/KTU-tutorial)  
-### [**KTU integration with dada2 workflow**](https://github.com/poyuliu/KTU/wiki/KTU-integration-with-dada2-workflow)
+### [Reclustering large ASV dataset using _ktusp_]
+### [**KTU integration with dada2/phyloseq workflow**]
