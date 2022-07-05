@@ -1,5 +1,5 @@
 ### [KTU tutorial](https://github.com/poyuliu/KTU2-beta/wiki/KTU-tutorial)  
 ### [Reclustering large ASV dataset using _ktusp_](https://github.com/poyuliu/KTU2-beta/wiki/ktusp)
 ### [KTU integration with dada2/phyloseq workflow](https://github.com/poyuliu/KTU2-beta/wiki/KTU-integration-with-dada2-and-phyloseq-workflows)
-### [Testing datasets and pre-trained databases](https://github.com/poyuliu/KTU2-beta/wiki/Testing-datasets-and-pre-trained-databases)
+### [Testing datasets and pre-trained databases](https://github.com/poyuliu/KTU2-beta/wiki/Testing-datasets-of-DADA2-and-phyloseq-workflows)
 ### [Pre-trained databases](https://github.com/poyuliu/KTU2-beta/wiki/Pre-trained-databases)
