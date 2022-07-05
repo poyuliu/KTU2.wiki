@@ -29,7 +29,6 @@ It reads a phyloseq object with the refseq slot.
 ps2KTU(
   ps = NULL,
   subset = NULL,
-  path2fasta = NULL,
   dnaseqs = NULL,
   method = "klustering",
   ...
