@@ -1,5 +1,8 @@
 
 # Pre-trained Databases for _Kaxonomy_ annotation
+The pre-trained databases contain a species+strain levels 16S rRNA gene database retrieved from NCBI (2022/02/10) and SILVA 7-level 16S rRNA gene database (ver. 138). Two hypervariable-region trimmed formats, V3V4 (341F-805R, primer-trimmed) and V4 (515F-806R, primer-trimmed) regions, are available. A pair of files (DB and TX, RDS format) are required for annotation by using `kaxonomy` function.  
+See how to use a pre-trained database for taxonomy annotation below. 
+
 DB name | Version/retrieval date | Region | DB file | Taxonomy file | Notes
 -- | -- | -- | -- | -- | --
 NCBI_V3V4 | 2022/02/10 | V3V4 | NCBI_20220210_V3V4_DB.RDS | NCBI_20220210_V3V4_TX.RDS | Species+strain levels
